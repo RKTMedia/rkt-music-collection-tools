@@ -1,0 +1,1 @@
+{"manifest_version":3,"name":"RKT Music Finder","version":"0.10.5","permissions":["scripting","storage","alarms","tabs"],"host_permissions":["https://rutracker.org/*","http://127.0.0.1:8765/*"],"action":{"default_popup":"popup.html"},"background":{"service_worker":"worker.js"}}

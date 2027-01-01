@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.py[cod]
+local_config.json
+RKT_MUSIC_SEARCH_QUEUE.xlsx
+data/
+data_stage2/
+data_stage4/
+*.sqlite
+*.sqlite3
+*.db
+*.db-wal
+*.db-shm
+RKT_EXPORT.zip
+RKT_SEARCH_EXPORT.zip
+music/
