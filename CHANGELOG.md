@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.10.5 public revision 2
+
+Initialize the download queue schema before the dashboard reads statistics, including on an existing empty installation.
+
 ## 0.10.5
 
 - First public source snapshot.

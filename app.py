@@ -280,6 +280,8 @@ def initialize_database():
 def main():
     p=argparse.ArgumentParser();p.add_argument('--open',action='store_true');p.add_argument('--export',action='store_true');a=p.parse_args()
     if not DB.exists():initialize_database()
+    with closing(stage3.dbopen(DB)):
+        pass
     if a.export:
         with closing(finder.connect(DB)) as db:print(export_snapshot(db));return
     server=make_server()

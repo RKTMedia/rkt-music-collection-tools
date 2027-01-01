@@ -1,5 +1,7 @@
 # RKT Music Collection Tools
 
+[Releases](https://github.com/RKTMedia/rkt-music-collection-tools/releases) · [History](CHANGELOG.md) · [Git](https://github.com/RKTMedia/rkt-music-collection-tools/commits/main/) · [Contributing](CONTRIBUTING.md) · [Issues](https://github.com/RKTMedia/rkt-music-collection-tools/issues/new/choose)
+
 [Русская версия](README.ru.md)
 
 A local workflow for researching and organizing a personal music collection. It combines a review dashboard, browser-assisted search capture, metadata review, authorized-source tracking, optional qBittorrent handoff, and local audio-file inspection. The application stores its working state in a local SQLite database.

@@ -1,5 +1,7 @@
 # RKT Music Collection Tools
 
+[Релизы](https://github.com/RKTMedia/rkt-music-collection-tools/releases) · [История](CHANGELOG.md) · [Git](https://github.com/RKTMedia/rkt-music-collection-tools/commits/main/) · [Участие](CONTRIBUTING.md) · [Issues](https://github.com/RKTMedia/rkt-music-collection-tools/issues/new/choose)
+
 [English version](README.md)
 
 Локальный рабочий процесс для исследования и организации личной музыкальной коллекции. В проект входят панель проверки, сбор результатов через браузерное расширение, проверка метаданных, учёт разрешённых источников, необязательная передача заданий в qBittorrent и локальный анализ аудиофайлов. Рабочие данные хранятся в локальной базе SQLite.
